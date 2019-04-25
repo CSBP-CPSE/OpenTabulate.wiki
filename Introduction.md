@@ -1,6 +1,6 @@
 # Introduction
 
-You now have rough idea of what OpenTabulate does (see [README](/README.md)), but perhaps you want to know more. Specifically, it supports
+You now have rough idea of what OpenTabulate does (see [README](https://github.com/CSBP-CPSE/OpenTabulate)), but perhaps you want to know more. Specifically, it supports
 
 - automated data retrieval
 - a systematic way of organizing and retrieving data using *sources files* (inspired by [OpenAddresses](https://openaddress.io)),
@@ -40,4 +40,4 @@ OpenTabulate supports several features that are useful in stringing together mic
 
 ### Getting started
 
-See [Running OpenTabulate](running_opentab.md).
+See [Running OpenTabulate](Running-OpenTabulate).
