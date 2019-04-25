@@ -24,7 +24,7 @@ Raw data in CSV and XML format are currently supported.
 
 #### How do we use OpenTabulate?
 
-Please view the [README](/README.md) and [Running OpenTabulate](running_opentab.md).
+Please view the [README](https://github.com/CSBP-CPSE/OpenTabulate) and [Running OpenTabulate](Running-OpenTabulate).
 
 #### Why was the OpenTabulate written?
 

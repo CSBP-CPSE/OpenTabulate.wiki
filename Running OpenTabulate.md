@@ -38,7 +38,7 @@ For general usage, the form is
 opentab [optional arguments] [SOURCE [SOURCE ...]]
 ```
 
-`SOURCE` is the path of your [source file](docs/source_files.md) corresponding to the data you want to process. You may list multiple source files to process in the same command. Remember that you must put the data in `raw` if you do not provide a `url` key in the source file! Optional arguments are listed in the table below.
+`SOURCE` is the path of your [source file](Writing-source-files) corresponding to the data you want to process. You may list multiple source files to process in the same command. Remember that you must put the data in `raw` if you do not provide a `url` key in the source file! Optional arguments are listed in the table below.
 
 | Short flag | Long flag | Description |
 | ---------- | --------- | ----------- |
